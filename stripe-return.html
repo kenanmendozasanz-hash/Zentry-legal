@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Returning to Zentry…</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, system-ui, sans-serif;
+      max-width: 480px; margin: 0 auto; padding: 60px 24px;
+      text-align: center;
+    }
+    .logo { font-size: 64px; margin-bottom: 16px; }
+    h1 { font-size: 22px; margin: 0 0 8px; }
+    p  { color: #666; line-height: 1.5; }
+    a.btn {
+      display: inline-block; margin-top: 24px;
+      background: #7233bf; color: #fff;
+      padding: 14px 28px; border-radius: 12px;
+      font-weight: 600; text-decoration: none;
+    }
+    code { font-size: 13px; color: #999; }
+  </style>
+  <script>
+    // Auto-redirect into the app on page load. iOS Safari catches the
+    // custom scheme and switches to the Zentry app.
+    window.addEventListener("load", function () {
+      window.location.href = "zentry://stripe-connect-return";
+    });
+  </script>
+</head>
+<body>
+  <div class="logo">⚡</div>
+  <h1>Returning to Zentry…</h1>
+  <p>Your Stripe onboarding is complete (or paused). The app should reopen automatically.</p>
+  <a class="btn" href="zentry://stripe-connect-return">Open Zentry</a>
+  <p style="margin-top:32px"><code>If nothing happens, tap the button above.</code></p>
+</body>
+</html>
